@@ -1,7 +1,7 @@
 This is mostly for my records, to make sure everything goes smoothly, but these are the instructions for creating a new release.
 
 
-## Beacn Utility
+## Pipeweaver
 1) Update the Version in Cargo.toml, and run `cargo build`
 2) Commit Cargo.toml and Cargo.lock to the repository
 3) Run the [Publish Release Draft](https://github.com/pipeweaver/pipeweaver/actions/workflows/release.yml) Action
