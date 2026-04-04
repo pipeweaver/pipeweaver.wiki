@@ -12,7 +12,7 @@ All the scripts are available in the [Pipeweaver Repo](https://github.com/pipewe
 
 
 ## How it's built
-The [Pipeweaver Repo](https://github.com/pipeweaver/pipeweaver-repo) is a 'barebones' repository that contains static files necessary to build distro specific repositories. The 'meat and potatoes' of the repository is handled via Github actions (specifically [this one](https://github.com/pipewaver/pipeweaver-repo/blob/main/.github/workflows/deploy.yml)). The action performs the following tasks:
+The [Pipeweaver Repo](https://github.com/pipeweaver/pipeweaver-repo) is a 'barebones' repository that contains static files necessary to build distro specific repositories. The 'meat and potatoes' of the repository is handled via Github actions (specifically [this one](https://github.com/pipeweaver/pipeweaver-repo/blob/main/.github/workflows/deploy.yml)). The action performs the following tasks:
 
 1. Check the Pipewaver repository for the latest utility release
 2. Fetch the .deb and .rpm file from that release, and place them into the correct repository locations
