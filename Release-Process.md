@@ -8,9 +8,9 @@ This is mostly for my records, to make sure everything goes smoothly, but these 
 4) Create the Changelog, and Publish the release.
 
 ## Pipeweaver Flatpak
-1) Edit `io.github.pipeweaver.yml`, and update the utility tag in the `sources` section
+1) Edit `io.github.pipeweaver.yml`, and update the release tag in the `sources` section
 2) Edit `io.github.pipeweaver.metainfo.xml` and add the release to the `releases` section
-3) Create a release with the tag matching the Utility version
+3) Create a release with the tag matching the pipeweaver version
 4) When the tag is created, the repo will run a build action, wait until that has completed
 
 ## Pipeweaver Repo
