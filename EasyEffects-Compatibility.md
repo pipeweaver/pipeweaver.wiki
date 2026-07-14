@@ -11,6 +11,7 @@ Most of the reports and issues posted here are from people trying to apply **glo
 > **Note**
 > This setup only supports one microphone and one output device (headphones or speakers). EasyEffects cannot apply effects to multiple input or output devices simultaneously. Additionally, using per-application processing in EasyEffects may interfere with Pipeweaver's per-application routing, so this guide is intended for global input and output effects only.
 
+Huge shout-out to wwmm, the author of EasyEffects who did most the leg work for this guide.
 
 ## 1. Configure EasyEffects
 
